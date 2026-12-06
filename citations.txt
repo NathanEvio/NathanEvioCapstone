@@ -1,0 +1,54 @@
+=== CITATIONS ===
+Keep this file in your capstone folder. Add to it as you go.
+If you borrowed it, cite it. If AI made it, cite it. Not sure? Cite it.
+
+AI-ASSISTED CODE
+----------------
+Tool:
+Prompt:
+Used in:
+Changes:
+
+AI-GENERATED MEDIA
+------------------
+File: my-song.mp3
+Tool: SunoAI
+Prompt: Create a relaxing song with my lyrics
+
+MEDIA SOURCES
+-------------
+What it is:
+  File: images/hero-1 
+        images/hero-2 
+        images/hero-3
+        images/about-hero and contact-hero
+        images/projects-hero
+        images/gallery-1
+        images/gallery-2
+        images/gallery-3
+        images/gallery-4
+        images/gallery-5
+        images/gallery-6
+        images/multimedia-hero
+  Source:
+  URL:  https://www.itcareerfinder.com/ 
+        https://www.alamy.com/stock-photo/white-music-notes.html?blackwhite=1&pseudoid=B9344ABA-D6A6-44EC-85A4-2E97B72FF494&sortBy=relevant
+        https://www.nvcc.edu/about/locations/loudoun/index.html 
+        https://www.istockphoto.com/photo/big-data-analytics-abstract-visualization-gm2220733208-637139059 
+        https://stock.adobe.com/contributor/206567849/wladimir1804 
+        Gallery 1-3: https://onvccs-my.sharepoint.com/:p:/g/personal/nje85664_email_vccs_edu/IQAa-Kzn_WGkSp-l_QDlmV2HAWbN2NhJOYaHmbA_DLmkkZM?e=Q6OBpX 
+        Gallery 4-6 and multimedia-hero:  https://canva.link/lyg19dkz50djqno
+  License: ITCareerFinder, Alamy,  NOVA Loudoun, ST, Original work
+
+Font 
+  Name: Roboto 
+        Open Sans
+  Source:   Google Fonts
+  URL:  https://fonts.google.com/specimen/Roboto?query=Roboto 
+        https://fonts.google.com/specimen/Open+Sans?query=Open+Sans 
+  License:  SIL Open Font License
+
+Icon set
+  Source:   Phosphor Icons
+  URL:      https://phosphoricons.com
+  License:  MIT
